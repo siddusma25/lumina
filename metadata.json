@@ -1,0 +1,8 @@
+{
+  "name": "Lumina IPTV - Netflix for Open TV",
+  "description": "A premium, Netflix-inspired IPTV platform featuring global live channels from the IPTV-org project, AI-powered discovery, and a seamless HLS player.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
